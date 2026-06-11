@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" fill="none" aria-hidden="true">
+  <rect width="520" height="400" rx="16" fill="#E8F4FD"/>
+  <circle cx="180" cy="200" r="80" fill="#5BA4E6" opacity="0.15"/>
+  <circle cx="340" cy="160" r="60" fill="#B91C1C" opacity="0.1"/>
+  <!-- Elderly figure -->
+  <circle cx="200" cy="140" r="36" fill="#D4A574"/>
+  <rect x="172" y="176" width="56" height="80" rx="12" fill="#5BA4E6"/>
+  <rect x="160" y="200" width="24" height="60" rx="8" fill="#4A90D9"/>
+  <rect x="216" y="200" width="24" height="60" rx="8" fill="#4A90D9"/>
+  <!-- Smartwatch on wrist -->
+  <rect x="148" y="248" width="28" height="20" rx="4" fill="#1E3A5F"/>
+  <rect x="152" y="252" width="20" height="12" rx="2" fill="#5BA4E6"/>
+  <!-- Heart rate line on watch -->
+  <polyline points="154,258 158,254 162,260 166,252 170,258" stroke="#B91C1C" stroke-width="1.5" fill="none"/>
+  <!-- Family member figure -->
+  <circle cx="360" cy="150" r="32" fill="#D4A574"/>
+  <rect x="336" y="182" width="48" height="70" rx="10" fill="#B91C1C"/>
+  <rect x="326" y="200" width="20" height="52" rx="6" fill="#991B1B"/>
+  <rect x="374" y="200" width="20" height="52" rx="6" fill="#991B1B"/>
+  <!-- Phone with alert -->
+  <rect x="348" y="230" width="24" height="40" rx="4" fill="#1E3A5F"/>
+  <rect x="352" y="236" width="16" height="24" rx="2" fill="#5BA4E6"/>
+  <circle cx="360" cy="244" r="4" fill="#B91C1C"/>
+  <!-- Connection arc -->
+  <path d="M240 220 Q300 180 340 210" stroke="#5BA4E6" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+  <!-- Alert notification -->
+  <rect x="300" y="100" width="120" height="36" rx="8" fill="#fff" stroke="#B91C1C" stroke-width="2"/>
+  <circle cx="316" cy="118" r="6" fill="#B91C1C"/>
+  <rect x="328" y="112" width="80" height="6" rx="3" fill="#E5E7EB"/>
+  <rect x="328" y="122" width="56" height="4" rx="2" fill="#E5E7EB"/>
+  <!-- Rural hint -->
+  <path d="M40 320 L80 280 L120 300 L160 270 L200 290 L240 260 L280 280 L320 250 L360 270 L400 240 L440 260 L480 230" stroke="#5BA4E6" stroke-width="2" fill="none" opacity="0.4"/>
+  <circle cx="80" cy="290" r="20" fill="#22C55E" opacity="0.3"/>
+  <rect x="420" y="300" width="40" height="30" rx="4" fill="#94A3B8" opacity="0.3"/>
+</svg>
